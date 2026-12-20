@@ -43,7 +43,7 @@
                                     <rect class="day" x="150" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
                                     <rect class="day" x="165" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
                                     <rect class="day" x="180" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
-                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
+                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
                                 </g>
                             </svg>
                         </div>
@@ -109,7 +109,7 @@
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                         <path fill-rule="evenodd" d="M5 3.25a.75.75 0 11-1.5 0 .75.75 0 011.5 0zm0 2.122a2.25 2.25 0 10-1.5 0v.878A2.25 2.25 0 005.75 8.5h1.5v2.128a2.251 2.251 0 101.5 0V8.5h1.5a2.25 2.25 0 002.25-2.25v-.878a2.25 2.25 0 10-1.5 0v.878a.75.75 0 01-.75.75h-4.5A.75.75 0 015 6.25v-.878zm3.75 7.378a.75.75 0 11-1.5 0 .75.75 0 011.5 0zm3-8.75a.75.75 0 100-1.5.75.75 0 000 1.5z"/>
                                     </svg>
-                                    0 Forkers
+                                    1 Forker
                                 </div>
                                 <div class="field">
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -137,14 +137,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="157.10473302489908" height="8" fill="orange"/>
-                    <rect mask="url(#languages-bar)" x="157.10473302489908" y="0" width="94.09893984587735" height="8" fill="#ff0000"/>
-                    <rect mask="url(#languages-bar)" x="251.20367287077644" y="0" width="64.48974916692055" height="8" fill="#44a51c"/>
-                    <rect mask="url(#languages-bar)" x="315.693422037697" y="0" width="39.241785517760945" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="354.93520755545796" y="0" width="37.44110582884025" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="392.3763133842982" y="0" width="27.964145110514394" height="8" fill="#4F5D95"/>
-                    <rect mask="url(#languages-bar)" x="420.3404584948126" y="0" width="19.927449466144264" height="8" fill="#00ADD8"/>
-                    <rect mask="url(#languages-bar)" x="440.26790796095685" y="0" width="19.732092039043145" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="157.07757189506015" height="8" fill="orange"/>
+                    <rect mask="url(#languages-bar)" x="157.07757189506015" y="0" width="94.16219883248904" height="8" fill="#ff0000"/>
+                    <rect mask="url(#languages-bar)" x="251.2397707275492" y="0" width="64.47859982458897" height="8" fill="#44a51c"/>
+                    <rect mask="url(#languages-bar)" x="315.7183705521382" y="0" width="39.23500118217132" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="354.9533717343095" y="0" width="37.434632804653454" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="392.38800453896295" y="0" width="27.95931051539076" height="8" fill="#4F5D95"/>
+                    <rect mask="url(#languages-bar)" x="420.3473150543537" y="0" width="19.924004299140776" height="8" fill="#00ADD8"/>
+                    <rect mask="url(#languages-bar)" x="440.27131935349445" y="0" width="19.728680646505524" height="8" fill="#f34b7d"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -202,7 +202,7 @@
                                 JavaScript
                             </div>
                             <small>
-                                <div>20.46%</div>
+                                <div>20.47%</div>
                             </small>
                         </div>
                         <div class="field language details">
